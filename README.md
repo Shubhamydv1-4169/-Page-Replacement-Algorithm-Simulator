@@ -5,7 +5,7 @@ This tool helps students understand **page hits, page faults, and frame replacem
 
 ---
 
-## 📌 Project Features
+## 📌 Project Feature
 
 ✅ Supports **6 Page Replacement Algorithms**
 - FIFO (First-In First-Out)
