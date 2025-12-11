@@ -31,10 +31,11 @@ This tool helps students understand **page hits, page faults, and frame replacem
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
-|----------|---------|
+
 | HTML5 | Structure |
 | CSS3 | Styling & Layout |
 | JavaScript (Vanilla) | Algorithm logic & interactivity |
+AI...
 
 ---
 
